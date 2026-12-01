@@ -1,0 +1,41 @@
+# Drenaje Pro CDMX
+
+Destape de drenajes en Benito Juárez, Ciudad de México. El sitio conecta solicitudes con profesionales independientes verificados; el trabajo lo ejecuta y lo garantiza el profesional asignado.
+
+## Servicios
+
+- Destape de drenaje principal y registros: Eliminación de tapones por raíces, sarro, toallitas o sedimentos en líneas generales de casas, departamentos y bajadas comunes de edificios. ($1,450 a $2,800 MXN; 45 a 90 min).
+- Tarjas de cocina, lavabos y zotehuelas: Desincrustación de grasa solidificada, jabón y restos orgánicos en tuberías de 1.5 y 2 pulgadas sin dañar el PVC ni los acabados. ($950 a $1,550 MXN; 30 a 50 min).
+- WC, coladeras de regadera y bajadas pluviales: Recuperación de objetos caídos, destape de inodoros con guía protectora de porcelana y limpieza de bajadas pluviales saturadas por hojas o tierra. ($1,050 a $1,750 MXN; 35 a 60 min).
+- Hidrojet de alta presión: Lavado interno 360° para restaurantes, condominios o líneas que se tapan cada pocos meses. El chorro pulveriza grasa petrificada y recupera el diámetro del tubo. ($2,900 a $4,800 MXN; 60 a 120 min).
+- Videoinspección con cámara HD: Detección de fracturas, raíces, colapsos o pendientes invertidas. Entregamos el video grabado y la ubicación exacta del punto. ($1,600 a $2,400 MXN; 40 a 60 min).
+- Mantenimiento preventivo de registros y trampas: Desazolve programado semestral o anual para condominios, oficinas y locales comerciales. Evita inundaciones en temporada de lluvias. (desde $2,200 MXN; Según registros).
+
+## Precios
+
+Rango publicado: $950 a $4,800 MXN. El precio final se confirma después de revisar el problema y antes de empezar.
+
+## Cobertura
+
+- Benito Juárez (base): Del Valle Norte, Centro y Sur, Narvarte Oriente y Poniente, Nápoles, Insurgentes Mixcoac, Letrán Valle, Portales, Álamos, San Pedro de los Pinos. Tiempo estimado: 30 a 40 min.
+- Cuauhtémoc: Roma Norte, Roma Sur, Hipódromo Condesa, Juárez, Cuauhtémoc, Doctores, Escandón. Tiempo estimado: 35 a 45 min.
+- Coyoacán: Villa Coyoacán, Del Carmen, Churubusco, Copilco, Paseos de Taxqueña, Pedregal de Carrasco, Coapa. Tiempo estimado: 40 a 50 min.
+- Miguel Hidalgo y Álvaro Obregón: Polanco, Anzures, Lomas de Chapultepec, San Ángel, Guadalupe Inn, Florida, Altavista. Tiempo estimado: 45 a 55 min.
+
+## Contexto local
+
+Nuestra base operativa está en la Alcaldía Benito Juárez. Desde ahí despachamos unidades equipadas con sonda eléctrica e hidrojet hacia Del Valle, Narvarte, Portales, Nápoles y colonias cercanas. La revisión empieza por ubicar el registro y confirmar si el tapón está en la línea del baño, la cocina o la bajante del edificio.
+
+## Contacto
+
+Teléfono: 55 0000 0000
+Correo: contacto@oficios-cdmx.example
+Horario: Lunes a domingo, 7:00 a 22:00
+Sitio: https://oficios-cdmx.example/
+
+## Notas
+
+- Garantía de 30 días por escrito, a cargo del profesional.
+- Visita de diagnóstico: $350 si no se realiza el servicio.
+- Facturación: CFDI 4.0. Pagos: Efectivo, transferencia SPEI y tarjeta.
+- Última revisión: 2026-11-26.

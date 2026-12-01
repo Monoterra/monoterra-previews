@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta name=\"robots\" content=\"noindex,nofollow\">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Casa Esmeralda — dos landings, un brief</title>
+<style>
+  :root{
+    --paper:#EFEDE6;--ink:#11150F;--muted:#5F6358;--line:#D5D3C8;
+    --emerald:#0B3A2B;--emerald-deep:#07130F;--brass:#B08A4A;--seal:#8C2F26;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.5;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  header{padding:18px 32px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:baseline;gap:20px;flex-wrap:wrap}
+  .mark{font-family:ui-monospace,Menlo,monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase}
+  .mark b{font-weight:700}
+  .mark span{color:var(--muted)}
+  main{max-width:1320px;margin:0 auto;padding:0 32px 80px}
+  .intro{padding:64px 0 44px;max-width:880px}
+  .kicker{font-family:ui-monospace,Menlo,monospace;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--seal);margin:0 0 18px}
+  h1{font-family:ui-serif,Georgia,"Times New Roman",serif;font-weight:400;font-size:clamp(38px,5.4vw,68px);line-height:1;letter-spacing:-.02em;margin:0 0 20px;max-width:18ch}
+  .lede{font-size:18px;line-height:1.55;color:#34372F;max-width:64ch;margin:0}
+  .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin:36px 0 0}
+  .facts div{background:var(--paper);padding:14px 16px}
+  .facts dt{font-family:ui-monospace,Menlo,monospace;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:0 0 4px}
+  .facts dd{margin:0;font-size:14px}
+
+  .pair{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line)}
+  .opt{background:#F7F6F1;display:flex;flex-direction:column;min-width:0}
+  .opt-head{padding:18px 22px 14px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:flex-start;gap:14px}
+  .opt-head h2{font-size:17px;margin:0;letter-spacing:-.01em}
+  .opt-head p{margin:3px 0 0;font-size:12.5px;color:var(--muted)}
+  .grade{font-family:ui-serif,Georgia,serif;font-size:26px;line-height:1;color:var(--emerald)}
+  .grade span{font-family:ui-monospace,Menlo,monospace;font-size:10px;color:var(--muted)}
+  .shot{display:block;border-bottom:1px solid var(--line);background:#fff;overflow:hidden;max-height:520px}
+  .shot img{display:block;width:100%;height:auto}
+  .body{padding:18px 22px 22px}
+  .body p{margin:0 0 12px;font-size:14px;line-height:1.55;color:#34372F}
+  .body p:last-child{margin-bottom:0}
+  .body b{color:var(--ink)}
+  .scores{display:grid;gap:8px;margin:16px 0 0;padding:14px 0 0;border-top:1px solid var(--line)}
+  .row{display:grid;grid-template-columns:96px 1fr 34px;align-items:center;gap:10px;font-size:11.5px;color:var(--muted)}
+  .bar{height:4px;background:#DDDBD1}
+  .bar i{display:block;height:100%;background:var(--emerald)}
+  .row b{font-family:ui-monospace,Menlo,monospace;font-size:10.5px;color:var(--ink);text-align:right}
+  .links{display:flex;gap:16px;padding:14px 22px;border-top:1px solid var(--line);font-size:12.5px}
+  .links a{text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:1px}
+  .links a:hover{color:var(--seal)}
+
+  section{padding:56px 0 0}
+  .shead{border-top:1px solid var(--ink);padding-top:14px;margin:0 0 24px;display:flex;justify-content:space-between;gap:22px;flex-wrap:wrap;align-items:baseline}
+  .shead h3{font-family:ui-serif,Georgia,serif;font-weight:400;font-size:28px;margin:0}
+  .shead p{margin:0;color:var(--muted);font-size:13.5px;max-width:50ch}
+
+  table{width:100%;border-collapse:collapse;font-size:13.5px}
+  th,td{text-align:left;padding:11px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{font-family:ui-monospace,Menlo,monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);border-bottom:1px solid var(--ink)}
+  td.ok{color:var(--emerald);font-weight:600}
+  td.warn{color:var(--seal);font-weight:600}
+
+  .verdict{background:var(--emerald-deep);color:#E8E4D6;padding:32px 34px;display:grid;grid-template-columns:1.1fr 1fr;gap:32px;align-items:start}
+  .verdict h3{font-family:ui-serif,Georgia,serif;font-weight:400;font-size:30px;margin:0 0 10px;color:#F4F0E2}
+  .verdict p{margin:0 0 12px;font-size:14px;line-height:1.6;color:#B9C4B6}
+  .verdict p:last-child{margin:0}
+  .verdict b{color:#F4F0E2}
+  .verdict ol{margin:0;padding-left:18px;color:#CFD8CB;font-size:13.5px;line-height:1.7}
+  footer{margin-top:56px;border-top:1px solid var(--line);padding-top:18px;font-size:12px;color:var(--muted);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  @media (max-width:820px){
+    .pair{grid-template-columns:1fr}
+    .verdict{grid-template-columns:1fr}
+    main,header{padding-left:20px;padding-right:20px}
+    .shot{max-height:340px}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="mark"><b>Casa Esmeralda</b> <span>/ rank &amp; rent</span></div>
+  <div class="mark"><span>28 nov 2026 · CDMX</span></div>
+</header>
+
+<main>
+  <div class="intro">
+    <p class="kicker">Dos landings, un brief, dos registros</p>
+    <h1>La misma piedra, dos formas de venderla.</h1>
+    <p class="lede">
+      Landing de generación de citas para un showroom de esmeraldas colombianas en Polanco.
+      Mismos datos, mismo objetivo —agendar por WhatsApp— y el mismo límite: sin fotografía,
+      todo el peso visual en tipografía y una esmeralda dibujada en SVG.
+    </p>
+    <dl class="facts">
+      <div><dt>Ticket</dt><dd>$18,000 – $45,000 MXN</dd></div>
+      <div><dt>Objetivo</dt><dd>Cita por WhatsApp</dd></div>
+      <div><dt>SEO</dt><dd>Local + FAQ schema</dd></div>
+      <div><dt>Peso</dt><dd>145 KB / 78 KB</dd></div>
+    </dl>
+  </div>
+
+  <div class="pair">
+    <article class="opt">
+      <div class="opt-head">
+        <div>
+          <h2>impeccable</h2>
+          <p>Expediente gemológico · papel mineral</p>
+        </div>
+        <div class="grade">9.5<span>/10</span></div>
+      </div>
+      <a class="shot" href="impeccable/index.html"><img src="em-imp.jpg" alt="Página completa de la versión impeccable"></a>
+      <div class="body">
+        <p><b>Qué es.</b> Un expediente: portada con la esmeralda como lámina de espécimen, las 4 C en fichas, certificado documentado, precios en libro mayor y cierre de visita.</p>
+        <p><b>Por qué funciona.</b> Es la que más confianza produce para un ticket de $30,000. Parece una casa establecida, no una tienda. El bloque de las 4 C enseña de verdad y sostiene el SEO.</p>
+        <p><b>Dónde pierde.</b> Es larga (8,650 px) y la oferta tarda en aparecer. Los 145 KB de fuentes embebidas en base64 pesan para un activo de rank &amp; rent.</p>
+        <div class="scores">
+          <div class="row"><span>Confianza</span><span class="bar"><i style="width:95%"></i></span><b>9.5</b></div>
+          <div class="row"><span>Conversión</span><span class="bar"><i style="width:75%"></i></span><b>7.5</b></div>
+          <div class="row"><span>SEO</span><span class="bar"><i style="width:95%"></i></span><b>9.5</b></div>
+          <div class="row"><span>Ejecución</span><span class="bar"><i style="width:95%"></i></span><b>9.5</b></div>
+        </div>
+      </div>
+      <div class="links">
+        <a href="impeccable/index.html">Abrir página</a>
+        <a href="em-imp.jpg">Captura completa</a>
+        <a href="em-imp-m.jpg">Móvil</a>
+      </div>
+    </article>
+
+    <article class="opt">
+      <div class="opt-head">
+        <div>
+          <h2>gpt-taste</h2>
+          <p>Cartel cinematográfico · verde profundo</p>
+        </div>
+        <div class="grade">9<span>/10</span></div>
+      </div>
+      <a class="shot" href="gpt-taste/index.html"><img src="em-gpt.jpg" alt="Página completa de la versión gpt-taste"></a>
+      <div class="body">
+        <p><b>Qué es.</b> Un cartel: titular centrado, la esmeralda como vitrina, bento de tres ofertas con precio visible y barra fija de llamada en móvil.</p>
+        <p><b>Por qué funciona.</b> Es la que más convierte. CTA arriba del pliegue, doble acción (WhatsApp y teléfono) y barra inferior permanente en móvil. El precio aparece antes que en la otra.</p>
+        <p><b>Dónde pierde.</b> La piedra queda cortada por el pliegue en escritorio. El certificado es una tarjeta, no un documento: menos prueba, más promesa.</p>
+        <div class="scores">
+          <div class="row"><span>Confianza</span><span class="bar"><i style="width:85%"></i></span><b>8.5</b></div>
+          <div class="row"><span>Conversión</span><span class="bar"><i style="width:95%"></i></span><b>9.5</b></div>
+          <div class="row"><span>SEO</span><span class="bar"><i style="width:90%"></i></span><b>9</b></div>
+          <div class="row"><span>Ejecución</span><span class="bar"><i style="width:90%"></i></span><b>9</b></div>
+        </div>
+      </div>
+      <div class="links">
+        <a href="gpt-taste/index.html">Abrir página</a>
+        <a href="em-gpt.jpg">Captura completa</a>
+        <a href="em-gpt-m.jpg">Móvil</a>
+      </div>
+    </article>
+  </div>
+
+  <section>
+    <div class="shead">
+      <h3>Lo que verifiqué</h3>
+      <p>Ambas cumplen el brief. Estas son las diferencias que importan para un activo de rank &amp; rent.</p>
+    </div>
+    <table>
+      <thead><tr><th style="width:26%">Criterio</th><th>impeccable</th><th>gpt-taste</th></tr></thead>
+      <tbody>
+        <tr><td>Title / description</td><td class="ok">58 / 153 caracteres</td><td class="ok">58 / 157 caracteres</td></tr>
+        <tr><td>Un solo h1</td><td class="ok">Sí</td><td class="ok">Sí</td></tr>
+        <tr><td>JSON-LD</td><td class="ok">JewelryStore + FAQPage</td><td class="ok">JewelryStore + FAQPage</td></tr>
+        <tr><td>FAQ rastreable</td><td class="ok">Texto visible, sin acordeón</td><td class="ok">&lt;details&gt; nativo, en el DOM</td></tr>
+        <tr><td>Desbordamiento a 390 px</td><td class="ok">0</td><td class="ok">0</td></tr>
+        <tr><td>Barra fija de contacto en móvil</td><td class="ok">Sí</td><td class="ok">Sí</td></tr>
+        <tr><td>Peso del archivo</td><td class="warn">145 KB (fuentes base64)</td><td class="ok">78 KB</td></tr>
+        <tr><td>Fotos</td><td class="warn">Ninguna (SVG)</td><td class="warn">Ninguna (SVG)</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <div class="verdict">
+      <div>
+        <h3>Cuál usar</h3>
+        <p><b>Para el dinero, gpt-taste.</b> Un rank &amp; rent cobra por lead: lo que importa es que la primera pantalla explique y ofrezca, y que el botón esté siempre a la vista. Eso lo hace mejor la versión oscura.</p>
+        <p><b>Para la marca, impeccable.</b> Si el activo se renta a una casa que quiere construir reputación y ticket alto, la versión clara vende más caro y con menos fricción de confianza.</p>
+      </div>
+      <div>
+        <h3>Qué mezclaría</h3>
+        <ol>
+          <li>La portada y el CTA de <b>gpt-taste</b>.</li>
+          <li>El certificado documentado de <b>impeccable</b>.</li>
+          <li>Los precios en libro mayor de <b>impeccable</b>, con los tres CTA de <b>gpt-taste</b>.</li>
+          <li>El bloque de las 4 C de <b>impeccable</b>: enseña más y es el que sostiene el SEO.</li>
+          <li>Las fuentes del sistema o una sola familia, para bajar de 145 KB a menos de 80.</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <span>esmeraldas · <a href="brief.md">brief.md</a></span>
+    <span>Sin fotografía: generación de imagen no disponible</span>
+  </footer>
+</main>
+
+</body>
+</html>

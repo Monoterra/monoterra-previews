@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta name=\"robots\" content=\"noindex,nofollow\">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rank & rent: dos versiones | Casa Esmeralda</title>
+<meta name="description" content="Dos montajes de la misma landing de rank and rent: plantilla Astro con config único y demo editorial de una sola página.">
+<style>
+:root{--paper:#f5f1e8;--cream:#fbf8f1;--ink:#141414;--clay:#b5532f;--line:#ddd5c6;--muted:#6b6459}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+.top{border-bottom:1px solid var(--line);font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.top .wrap{display:flex;justify-content:space-between;gap:16px;padding-top:16px;padding-bottom:16px}
+main{padding:64px 0 72px}
+.eyebrow{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--clay);margin:0 0 18px;font-weight:600}
+h1{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:clamp(2.6rem,5vw,4.2rem);line-height:.98;letter-spacing:-.035em;margin:0 0 22px;max-width:15ch;text-wrap:balance}
+.lead{font-size:17px;color:var(--muted);max-width:62ch;margin:0 0 48px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.card{display:block;background:var(--cream);border:1px solid var(--line);text-decoration:none;transition:border-color .2s,transform .2s}
+.card:hover{border-color:var(--clay);transform:translateY(-3px)}
+.card img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top center;border-bottom:1px solid var(--line)}
+.body{padding:24px}
+.tag{display:block;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--clay);font-weight:600;margin-bottom:8px}
+h2{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:26px;line-height:1.1;margin:0 0 8px;letter-spacing:-.02em}
+.card p{font-size:13.5px;color:var(--muted);margin:0 0 16px}
+.card code{font-size:12px;background:#eee7d9;padding:1px 5px}
+.cta{font-size:10px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--ink)}
+.card:hover .cta{color:var(--clay)}
+.note{font-size:12px;color:var(--muted);margin:34px 0 0;border-top:1px solid var(--line);padding-top:18px}
+.also{font-size:12px;color:var(--muted);margin:10px 0 0}
+.also a{color:var(--clay)}
+:focus-visible{outline:3px solid rgba(181,83,47,.55);outline-offset:3px}
+@media(max-width:760px){.grid{grid-template-columns:1fr}main{padding:44px 0 56px}.wrap{padding:0 18px}}
+</style>
+</head>
+<body>
+<div class="top"><div class="wrap"><span>Rank &amp; rent</span><span>CDMX · 2026</span></div></div>
+<main class="wrap">
+  <p class="eyebrow">Mismo brief, mismo servicio, dos montajes</p>
+  <h1>Dos formas de montar la misma landing.</h1>
+  <p class="lead">Las dos versiones venden destape de drenajes en Benito Juárez: mismo precio, misma garantía, mismo objetivo de agendar una visita. Cambia cómo se construyen y cómo se ven.</p>
+
+  <div class="grid">
+    <a class="card" href="../astro/">
+      <img src="astro.jpg" alt="Captura de la versión Astro: hero con formulario y acento terracota">
+      <div class="body">
+        <span class="tag">Astro · config único</span>
+        <h2>Plantilla con temas</h2>
+        <p>Un archivo <code>landing.ts</code> controla marca, tema, contenido y SEO. Cambias <code>tema</code> de terracota a azul y toda la página cambia.</p>
+        <span class="cta">Abrir versión Astro →</span>
+      </div>
+    </a>
+
+    <a class="card" href="../demo/">
+      <img src="demo.jpg" alt="Captura del demo editorial anterior">
+      <div class="body">
+        <span class="tag">HTML · una página</span>
+        <h2>Demo editorial</h2>
+        <p>La primera versión: un solo archivo HTML con fotografía, formulario en el hero y contenido fijo. Sin build ni config.</p>
+        <span class="cta">Abrir demo anterior →</span>
+      </div>
+    </a>
+  </div>
+
+  <p class="note">Los dos enlaces viven en este mismo túnel. Si esta computadora se apaga o el túnel se cierra, dejan de responder.</p>
+  <p class="also">También está el comparador de Esmeraldas: <a href="../esmeraldas/">ver las dos versiones →</a></p>
+</main>
+</body>
+</html>
